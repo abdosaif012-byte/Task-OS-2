@@ -18,4 +18,8 @@ jobs:
       - name: "Docker Login"
         run: docker login --username ${{ secrets.DOCKER_USERNAME_OS2}} --password ${{ secrets.DOCKER_PASSWORD_TOKEN_OS2}}
 
-        
+      - name: "Building docker image"  
+        run : docker build -t ${{ secrets.DOCKER_USERNAME_OS2}}/task2_os .
+
+      - name: "Push to DockerHub"  
+        run : docker push ${{ secrets.DOCKER_USERNAME_OS2}}/task2_os
