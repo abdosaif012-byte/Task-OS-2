@@ -14,3 +14,8 @@ jobs:
     steps:
       - name: "Print files"
         run : ls
+
+      - uses: actions/checkout@v3    
+
+      - name: "Print files After"
+        run : ls    
