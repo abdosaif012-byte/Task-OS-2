@@ -12,10 +12,10 @@ jobs:
 
 
     steps:
-      - name: "Print files"
-        run : ls
-
+      
       - uses: actions/checkout@v3    
 
-      - name: "Print files After"
-        run : ls    
+      - name: "Docker Login"
+        run: docker login --username ${{ secrets.DOCKER_USERNAME_OS2}} --password ${{ secrets.DOCKER_PASSWORD_TOKEN_OS2}}
+
+        
