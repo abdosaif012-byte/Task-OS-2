@@ -1,6 +1,10 @@
 
 FROM nginx:alpine
 
-COPY . /usr/share/nginx/html
+WORKDIR /usr/share/nginx/html
 
-EXPOSE 99
+COPY . .
+
+EXPOSE 2005
+
+# the code is for html/css file
