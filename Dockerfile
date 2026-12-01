@@ -5,6 +5,6 @@ WORKDIR /usr/share/nginx/html
 
 COPY . .
 
-EXPOSE 2005
+EXPOSE 80
 
-# the code is for html/css file
+
